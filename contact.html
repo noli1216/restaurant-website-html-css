@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact</title>
+
+    <!-- Google Fonts removed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu+Condensed&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style/contact.css" />
+    <link rel="stylesheet" href="style/menu.css" />
+    <link rel="stylesheet" href="style/commen.css" />
+    <link rel="stylesheet" href="style/nav.css" />
+    <link rel="stylesheet" href="style/hero.css" />
+    <link rel="stylesheet" href="style/footer.css" />
+    <link rel="stylesheet" href="style/media-queries.css" />
+  </head>
+  <body>
+    <header class="skewed-header">
+      <div
+        class="header-bg"
+        style="background-image: url(&quot;./imge/contact.jpg&quot;)"
+      ></div>
+      <div class="skewed-header-wrapper">
+        <div class="skewed-header-content">
+          <div class="heading-wrapper">
+            <h1>Contact</h1>
+          </div>
+          <nav class="links-wrapper">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <div class="page-container-wrapper">
+      <div class="contact-grid-wrapper">
+        <!-- LEFT SIDE -->
+        <div class="company-sidebar-wrapper">
+          <div class="logo">
+            <img
+              src="./imge/decamp-fantastic-fries-logo-dark.png"
+              alt="Decamp Fantastic Fries Logo"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="company-details-wrapper">
+            <i class="fa-solid fa-location-dot"></i>
+            <address>
+              123 Any Street <br />
+              Scottsdale, AZ 85251
+            </address>
+          </div>
+
+          <div class="company-details-wrapper">
+            <i class="fa-solid fa-phone"></i>
+            <div>555 555 5555</div>
+          </div>
+
+          <div class="company-details-wrapper">
+            <i class="fa-solid fa-clock"></i>
+            <div>10 AM – Midnight</div>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE (FORM) -->
+        <div class="form-wrapper">
+          <form>
+            <div class="form-group">
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              />
+              <label for="name">Name</label>
+            </div>
+
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Your email"
+                required
+              />
+              <label for="email">Email</label>
+            </div>
+
+            <div class="form-group">
+              <textarea
+                name="message"
+                id="message"
+                rows="5"
+                placeholder="Enter your message here..."
+                required
+              ></textarea>
+              <label for="message">Message</label>
+            </div>
+
+            <div class="spacer10"></div>
+
+            <div class="btn-center">
+              <button type="submit" class="send-btn">Send</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="spacer60"></div>
+
+    <!--footer feauter-->
+
+    <footer class="footer-container-wrapper">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="logo-footer">
+            <img
+              src="./imge/decamp-fantastic-fries-logo-white.png"
+              alt="Logo"
+            />
+          </div>
+
+          <div class="phone-hours-wrapper">
+            <span class="phone">555 555 5555</span>
+            <span class="hour">10:am Midenght</span>
+          </div>
+        </div>
+        <!--footer nav-->
+        <nav class="footer-nav-container">
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="about.html">About</a>
+            </li>
+            <li>
+              <a href="menu.html">Menu</a>
+            </li>
+            <li>
+              <a href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </nav>
+        <!--social media icons-->
+        <div class="social-media-icons">
+          <a href="https://www.facebook.com/">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="https://www.twitter.com/">
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+          <a href="https://www.instagram.com/">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+        <div class="copy-right">
+          <p>&copy; 2026 Decamp Fantastic Fries. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

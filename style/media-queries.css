@@ -1,0 +1,128 @@
+@media (max-width: 768px) {
+  .header-wrapper {
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .header-wrapper > .left-column {
+    order: 2;
+    margin: 10px 0 15px 0;
+  }
+
+  .header-wrapper > .center-column {
+    order: 1;
+    width: 100%;
+  }
+
+  .header-wrapper > .right-column {
+    order: 3;
+    margin-top: 15px;
+  }
+
+  .links-wrapper ul {
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+
+  .links-wrapper ul li {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+    width: 100%;
+  }
+
+  .hero-section {
+    padding: 50px 10px;
+  }
+
+  .footer-section {
+    height: auto;
+  }
+
+  .footer-section > .footer-wrapper {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .footer-nav-container ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+    margin: 20px 0;
+  }
+
+  /*about page*/
+  .skewed-header-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .skewed-header .header-bg {
+    /* background-size: 750px; */
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+  }
+
+  .page-wrapper {
+    padding-left: 21px;
+    padding-right: 21px;
+    margin-top: 30px;
+  }
+  .page-wrapper img {
+    margin: 0 0 25px !important;
+    width: 100% !important;
+  }
+
+  .square {
+    display: grid;
+    grid-template-columns: 1fr !important;
+  }
+
+  .square > .text-wrapper {
+    order: 1;
+  }
+
+  .square > .img-wrapper {
+    order: 2;
+  }
+
+  .img-wrapper {
+    padding: 0 21px;
+    margin-bottom: 21px;
+  }
+
+  .img-wrapper img {
+    width: 100%;
+    display: block;
+  }
+
+  .contact-grid-wrapper {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .form-wrapper {
+    padding: 30px 20px;
+  }
+
+  .company-details-wrapper {
+    width: 100%;
+    padding-left: 30px;
+    padding-right: 30px;
+    
+  }
+
+  .send-btn {
+    padding: 12px;
+    font-size: 1em;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+  }
+}

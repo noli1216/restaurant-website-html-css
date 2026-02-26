@@ -1,0 +1,114 @@
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 190px;
+  background-color: #11122b;
+  color: #cbcbcb;
+  padding: 60px 100px;
+}
+.header-wrapper > .left-column {
+  display: flex;
+  align-items: center;
+}
+.left-column > .hours-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.icon i {
+  font-size: 2em;
+  margin-right: 15px;
+}
+.header-wrapper > .left-column > .hours-wrapper {
+  font-family: Roboto, sans-serif;
+  color: #858585;
+  font-size: 1.2em;
+}
+
+.hours-wrapper > .hours {
+  font-family: "Ubuntu Condensed", sans-serif;
+  color: #858585;
+  font-size: 0.8em;
+}
+
+/* center columen  */
+
+.banner-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.banner-img img {
+  width: 216px;
+  height: 100%;
+}
+
+.header-wrapper > .center-column {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  
+  grid-gap: 42px;
+}
+
+.header-wrapper > .center-column > .banner-img {
+  display: flex;
+  justify-content: center;
+}
+
+.links-wrapper ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+
+ 
+  list-style: none;
+}
+.links-wrapper ul li a {
+  font-family: "Ubuntu Condensed", sans-serif;
+  color: white;
+  text-decoration: none;
+  transition: 0.5s;
+  
+}
+.links-wrapper ul li a:hover {
+  color: #cea135;
+  letter-spacing: 2px;
+}
+.links-wrapper  ul li {
+  width: 72px;
+  text-align: center;
+}
+
+/* right column */
+.header-wrapper > .right-column {
+  display: flex;
+  align-items: center;
+}
+
+.header-wrapper > .right-column > .adress-wrapper {
+  font-family: "Ubuntu Condensed", sans-serif;
+  text-align: right;
+}
+
+.header-wrapper > .right-column > .adress-wrapper a {
+  color: #858585;
+  text-decoration: none;
+  font-size: 0.9em;
+  transition: 0.5s;
+}
+
+.header-wrapper > .right-column a:hover {
+  color: #cea135;
+}
+.header-wrapper > .right-column i {
+  font-size: 2em;
+  color: #858585;
+}
+.header-wrapper > .right-column i:hover {
+  color: #cea135;
+}

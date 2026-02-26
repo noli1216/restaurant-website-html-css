@@ -1,0 +1,130 @@
+
+*{
+         box-sizing: border-box;
+
+}
+.contact-grid-wrapper {
+
+  width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 100px;
+}
+
+.logo img {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.company-details-wrapper {
+  font-family: "Ubuntu Condensed", sans-serif;
+  font-weight: 900;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-align: right;
+  font-size: 1.25em;
+  align-items: center;
+}
+
+i {
+  color: #cea135;
+}
+
+/* form styles */
+.form-group {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+form input {
+  font-size: 1.5em;
+  font-family: inherit;
+  color: inherit;
+  padding: 1.5rem 2rem;
+  border-radius: 2px;
+  border: none;
+  border-bottom: 3px solid #11122b;
+  width: 100%;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+form input:focus {
+  outline: none;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+  border-bottom: 3px solid #cea135;
+}
+
+form textarea {
+  margin-top: 20px;
+  width: 100%;
+  height: 250px;
+  font-size: 1.5em;
+  font-family: inherit;
+  color: inherit;
+  padding: 1.5rem 2rem;
+  border-radius: 3px;
+  border: 3px solid #11122b;
+  transition: all 0.3s ease;
+}
+
+form textarea:focus {
+  outline: none;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+  border: 3px solid #cea135;
+}
+
+form input::-webkit-input-placeholder,
+form textarea::-webkit-input-placeholder {
+  color: #11122b;
+}
+
+form input:focus::-webkit-input-placeholder,
+form textarea:focus::-webkit-input-placeholder {
+  color: transparent;
+}
+
+.btn-center button {
+  background-color: #cea135;
+  color: #11122b;
+  font-size: 1.25em;
+  padding: 10px 25px;
+  border: 1px solid #cea135;
+  border-radius: 2px;
+  outline: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+
+
+form label {
+  font-size: 1.2rem;
+  font-family: inherit;
+  font-weight: 700;
+  margin-left: 0.7rem;
+  display: block;
+  color: #cea135;
+  transition: all 0.3s ease;
+  visibility: hidden;
+  opacity: 0;
+}
+form input:focus + label,
+textarea:focus + label {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(1rem);
+}
+
+.btn-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ button:active {
+  box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.4);
+}
