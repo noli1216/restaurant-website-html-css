@@ -126,3 +126,24 @@
     border-radius: 8px;
   }
 }
+
+
+/* 480px and below */
+@media (max-width: 480px) {
+
+  .links-wrapper ul li {
+    font-size: 1.2em;
+  }
+
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .form-wrapper {
+    padding: 20px 15px;
+  }
+
+  .company-details-wrapper {
+    font-size: 1em;
+  }
+}
